@@ -147,7 +147,9 @@ and counts each refusal in the per-CPU map ``refused``. That closes the
 path through a multipath TCP listener and leaves two others open: the
 race on a plain TCP listener, and the migration of request sockets that
 ``net.ipv4.tcp_migrate_req=1`` enables. A listener opened before the load
-keeps working. Its selector is ``CONFIG_MPTCP``.
+keeps working. Its selector is ``CONFIG_MPTCP``. Beside the source
+``reproducer/cve-2026-98432-mptcp-probe.py`` tries to create such a
+socket, without triggering the bug, and ``t3132-mptcp-block`` drives it.
 
 app-sandbox
 -----------
