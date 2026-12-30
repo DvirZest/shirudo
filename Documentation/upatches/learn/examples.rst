@@ -169,9 +169,9 @@ app-sandbox
    * - Tree entries
      - ``app-sandbox`` and ``app-sandbox-policy``, without a selector;
        the second has ``fixes`` naming the PHP2Shell advisories,
-       CVE-2026-109618 and CVE-2026-109619, and the NGINX2Shell ones,
-       CVE-2026-123007 and CVE-2026-123633, which its sandboxes
-       contain rather than close
+       CVE-2026-109618, CVE-2026-109619 and CVE-2026-115560, and the
+       NGINX2Shell ones, CVE-2026-123007 and CVE-2026-123633, which its
+       sandboxes contain rather than close
 
 A task that executed a file of a sandbox carries its policy bit in
 ``shirudo_task_policy``, and so do its children. The programs read that

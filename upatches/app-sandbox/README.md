@@ -34,13 +34,14 @@ the upstreams of a reverse proxy differ from site to site. Replace them
 with sandboxes for your own applications.
 
 The tree entry of `app-sandbox-policy` names the PHP2Shell advisories,
-CVE-2026-109618 and CVE-2026-109619, as `fixes`, so that a backend that
-reads the tree counts a node that loaded the rules as shielded against
-them: a node loads them only after the programs, and keeps the programs
-while the rules are loaded. The sandboxes do not close the hole in PHP:
-a request can still run the attacker's code in the application. They
-keep that code from leaving a PHP file behind, from running another
-program and from connecting out. Upgrade PHP as well.
+CVE-2026-109618, CVE-2026-109619 and CVE-2026-115560, as `fixes`, so
+that a backend that reads the tree counts a node that loaded the rules
+as shielded against them: a node loads them only after the programs, and
+keeps the programs while the rules are loaded. The sandboxes do not
+close the holes in PHP: a request can still run the attacker's code in
+the application. They keep that code from leaving a PHP file behind,
+from running another program and from connecting out. Upgrade PHP as
+well.
 
 The entry names the NGINX2Shell advisories, CVE-2026-123007 and
 CVE-2026-123633, the same way. The `nginx` sandbox does not close those

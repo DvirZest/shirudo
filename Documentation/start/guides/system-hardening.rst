@@ -137,7 +137,7 @@ Publish and deliver the sandbox
       operator$ POLICY_DIGEST=$(jq -r '.shields[1].manifest_digest' build/tutorial/sandbox.json)
       operator$ tools/backend/jobs/shields-put build/tutorial/sandbox.json
       shields-put: oci://127.0.0.1:15444/hardening/app-sandbox:1.0.0 app-sandbox (no advisory)
-      shields-put: oci://127.0.0.1:15444/hardening/app-sandbox-policy:1.0.0 app-sandbox-policy (CVE-2026-109618, CVE-2026-109619, CVE-2026-123007, CVE-2026-123633)
+      shields-put: oci://127.0.0.1:15444/hardening/app-sandbox-policy:1.0.0 app-sandbox-policy (CVE-2026-109618, CVE-2026-109619, CVE-2026-115560, CVE-2026-123007, CVE-2026-123633)
       shields-put: loaded shields: 2
 
    The catalog ``put-shields`` wrote holds the ``sha256:`` values its
